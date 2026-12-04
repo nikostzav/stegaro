@@ -10,6 +10,9 @@ stegaro/
 └── frontend/   # React app — see frontend/README.md
 ```
 
+**Live demo:** https://homefolio-demo.vercel.app
+Πτυχιακή εργασία – Νικόλαος Τζαβέλλας (Π18150), Πανεπιστήμιο Πειραιώς
+
 ## Features
 
 - Browse/search/filter listings by city, type (buy/rent), property type, price, and bedrooms
