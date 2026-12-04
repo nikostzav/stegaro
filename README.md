@@ -1,11 +1,11 @@
-# Homefolio
+# stegaro
 
 A full-stack real-estate listing app: browse and filter properties, save favorites, message listing owners in real time, and get personalized recommendations from a fuzzy-TOPSIS multi-criteria ranking engine.
 
 This is a monorepo with two independently deployable pieces:
 
 ```
-Homefolio/
+stegaro/
 ├── backend/    # Node.js/Express + PostgreSQL + Socket.IO API — see backend/README.MD
 └── frontend/   # React app — see frontend/README.md
 ```
